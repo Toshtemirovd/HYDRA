@@ -958,15 +958,14 @@
     padding-top: 61px;
   }
 
-  .triangle {
-    position: absolute;
-    top: 181px;
-    left: 230px;
+ 
+  .vedio-img{
+    width: 594px;
+    max-width: 100%;
   }
-  .date {
-    position: absolute;
-    top: 380px;
-    left: 35px;
+ 
+  .date{
+    display: none;
   }
   .video-reel-right h5 {
     padding-top: 60px;
@@ -986,6 +985,9 @@
   .img-left-one {
     display: block;
   }
+  .triangle{
+    display: none;
+  }
   .give {
     display: block;
   }
@@ -993,8 +995,8 @@
     padding-top: 81px;
   }
   .img-left-one img {
-    width: 594px;
-    max-width: 100%;
+    max-width: 594px;
+    width: 100%;
   }
 
   .features-hero-left h5 {
